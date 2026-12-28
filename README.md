@@ -125,22 +125,6 @@ Install the full build if needed: `sudo apt install ffmpeg`.
 
 ---
 
-## Publishing this folder to GitHub
-
-```bash
-cd resolvagram
-git init
-git add .
-git commit -m "Resolve to Instagram converter"
-git branch -M main
-git remote add origin https://github.com/el-jefe88/resolvagram.git
-git push -u origin main
-```
-
-Create the empty repository on github.com first (no README), then run the commands above. Add a license (MIT is a common choice for small tools) via *Add file → Create new file → LICENSE* on GitHub.
-
----
-
 ## Related projects
 
 - **Paper Edit → Clips**: log in/out points from a paper edit, then batch-convert the segments to DNxHR proxies and full-quality files for Resolve.
